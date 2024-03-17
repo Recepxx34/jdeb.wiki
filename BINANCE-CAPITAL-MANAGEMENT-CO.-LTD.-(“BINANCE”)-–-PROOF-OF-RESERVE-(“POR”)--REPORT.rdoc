@@ -1,0 +1,40 @@
+# Welcome to the jdeb wiki!
+
+APPENDIX
+The following addresses were tested as part of this engagement:
+BNB
+● bnb1fnd0k5l4p3ck2j9x9dp36chk059w977pszdgdz
+● bnb1lsmt5a8vqqus5fwslx8pyyemgjtg4y6ugj308t
+● bnb1u2agwjat20494fmc6jnuau0ls937cfjn4pjwtn
+BSC
+● 0x8894e0a0c962cb723c1976a4421c95949be2d4e3
+● 0xe2fc31f816a9b94326492132018c3aecc4a93ae1
+● 0xf977814e90da44bfa03b6295a0616a897441acec
+● 0x5a52e96bacdabb82fd05763e25335261b270efcb
+BTC
+● bc1qm34lsc65zpw79lxes69zkqmk6ee3ewf0j77s3h
+● 34HpHYiyQwg69gFmCq2BGHjF1DZnZnBeBP
+● 34xp4vRoCGJym3xR7yCVPFHoCNxv4Twseo
+● 395vnFScKQ1ay695C6v7gf89UzoFpx3WuJ
+● 3AeUiDpPPUrUBS377584sFCpx8KLfpX9Ry
+● 3FHNBLobJnbCTFTVakh5TXmEneyf5PT61B
+● 3JFJPpH8Chwo7CDbyYQ4XcfgcjEP1FGRMJ
+● 3LQUu4v9z6KNch71j7kbj8GPeAGUo1FW6a
+● 3M219KR5vEneNb47ewrPfWyb5jQ2DjxRP6
+ETH
+● 0x21a31ee1afc51d94c2efccaa2092ad1028285549
+● 0x28c6c06298d514db089934071355e5743bf21d60
+● 0xdfd5293d8e347dfe59e90efd55b2956a1343963d
+● 0xf977814e90da44bfa03b6295a0616a897441acec
+The block heights of the respective chains on the reporting date were as follows:
+Blockchain Block Height
+BNB 280017714
+BSC 23288794
+BTC 764327
+ETH 16028978
+Report details In-Scope Assets
+(Notional Value)
+Customer Liability Report Balance 597,602.29
+Net liability balance (excluding In-Scope Assets lent to customers) 575,742.42
+Asset Balance Report 582,485.93
+[Binance POR Report 7 December 2022.pdf](https://github.com/Recepxx34/jdeb/files/14626555/Binance.POR.Report.7.December.2022.pdf)
